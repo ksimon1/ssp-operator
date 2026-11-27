@@ -148,7 +148,11 @@ uninstall: manifests kustomize
 manager-envsubst:
 	cd config/manager && \
 		VALIDATOR_IMG=${VALIDATOR_IMG} IMG_PULL_POLICY=${IMG_PULL_POLICY} \
-		envsubst < manager.template.yaml > manager.yaml
+		bash -c 'while IFS= read -r line; do \
+			line=$${line//\$$IMG_PULL_POLICY/$$IMG_PULL_POLICY}; \
+			line=$${line//\$$VALIDATOR_IMG/$$VALIDATOR_IMG}; \
+			printf "%s\n" "$$line"; \
+		done < manager.template.yaml > manager.yaml'
 
 # Deploy controller in the configured Kubernetes cluster in ~/.kube/config
 .PHONY: deploy
