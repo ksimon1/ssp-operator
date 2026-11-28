@@ -10,7 +10,7 @@ require (
 	github.com/kubevirt/monitoring/pkg/metrics/parser v0.0.0-20251113100301-4dc32c58c379
 	github.com/onsi/ginkgo/v2 v2.33.0
 	github.com/onsi/gomega v1.43.1
-	github.com/openshift/api v0.0.0-20261027123455-77c45d1bcab3 // release-5.1
+	github.com/openshift/api v0.0.0-20261126211652-889c1f5c276a // release-5.1
 	github.com/openshift/custom-resource-status v1.1.2
 	github.com/openshift/library-go v0.0.0-20261026152858-44b7b5e755ab // release-5.1
 	github.com/operator-framework/api v0.45.0
