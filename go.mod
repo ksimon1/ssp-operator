@@ -12,7 +12,7 @@ require (
 	github.com/onsi/gomega v1.43.1
 	github.com/openshift/api v0.0.0-20261027123455-77c45d1bcab3 // release-5.1
 	github.com/openshift/custom-resource-status v1.1.2
-	github.com/openshift/library-go v0.0.0-20261026152858-44b7b5e755ab // release-5.1
+	github.com/openshift/library-go v0.0.0-20261125215858-1f32fc614278 // release-5.1
 	github.com/operator-framework/api v0.45.0
 	github.com/operator-framework/operator-lib v0.19.0
 	github.com/prometheus-operator/prometheus-operator/pkg/apis/monitoring v0.94.0
