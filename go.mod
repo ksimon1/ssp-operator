@@ -6,37 +6,37 @@ require (
 	github.com/blang/semver/v4 v4.0.0
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/go-logr/logr v1.4.4
-	github.com/google/cel-go v0.31.0
-	github.com/kubevirt/monitoring/pkg/metrics/parser v0.0.0-20251113100301-4dc32c58c379
-	github.com/onsi/ginkgo/v2 v2.33.0
-	github.com/onsi/gomega v1.43.1
-	github.com/openshift/api v0.0.0-20261027123455-77c45d1bcab3 // release-5.1
+	github.com/google/cel-go v0.32.0
+	github.com/kubevirt/monitoring/pkg/metrics/parser v0.0.0-20261207115214-ec9f2bca193d
+	github.com/onsi/ginkgo/v2 v2.36.0
+	github.com/onsi/gomega v1.45.0
+	github.com/openshift/api 59b83f3b60a7 // release-5.1
 	github.com/openshift/custom-resource-status v1.1.2
-	github.com/openshift/library-go v0.0.0-20261026152858-44b7b5e755ab // release-5.1
-	github.com/operator-framework/api v0.45.0
+	github.com/openshift/library-go v0.0.0-20261204193326-b4b59726a7c4 // release-5.1
+	github.com/operator-framework/api v0.47.1
 	github.com/operator-framework/operator-lib v0.19.0
-	github.com/prometheus-operator/prometheus-operator/pkg/apis/monitoring v0.94.0
-	github.com/prometheus/client_golang v1.24.1
+	github.com/prometheus-operator/prometheus-operator/pkg/apis/monitoring v0.95.2
+	github.com/prometheus/client_golang v1.25.0
 	github.com/prometheus/client_model v0.6.3
-	github.com/prometheus/common v0.71.0
+	github.com/prometheus/common v0.74.0
 	github.com/rhobs/operator-observability-toolkit v0.0.30
 	github.com/spf13/cobra v1.10.2
-	github.com/spf13/pflag v1.0.10
-	golang.org/x/sync v0.24.0
+	github.com/spf13/pflag v1.1.0
+	golang.org/x/sync v0.25.0
 	gomodules.xyz/jsonpatch/v2 v2.5.0
-	k8s.io/api v0.37.1
-	k8s.io/apiextensions-apiserver v0.37.1
-	k8s.io/apimachinery v0.37.1
-	k8s.io/client-go v0.37.1
-	k8s.io/kube-aggregator v0.37.1
-	k8s.io/streaming v0.37.1
-	k8s.io/utils v0.0.0-20260707023825-cf1189d6abe3
-	kubevirt.io/api v1.9.0
-	kubevirt.io/containerized-data-importer-api v1.66.1
+	k8s.io/api v0.37.4
+	k8s.io/apiextensions-apiserver v0.37.4
+	k8s.io/apimachinery v0.37.4
+	k8s.io/client-go v0.37.4
+	k8s.io/kube-aggregator v0.37.4
+	k8s.io/streaming v0.37.4
+	k8s.io/utils v0.0.0-20261209134722-0fdc4ec4e9cd
+	kubevirt.io/api v1.10.0
+	kubevirt.io/containerized-data-importer-api v1.67.0
 	kubevirt.io/controller-lifecycle-operator-sdk/api v0.2.4
-	kubevirt.io/ssp-operator/api v0.0.0
+	kubevirt.io/ssp-operator/api v0.27.0
 	kubevirt.io/vm-console-proxy/api v0.10.0
-	sigs.k8s.io/controller-runtime v0.25.1
+	sigs.k8s.io/controller-runtime v0.25.3
 	sigs.k8s.io/yaml v1.6.0
 )
 
